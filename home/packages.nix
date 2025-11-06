@@ -14,7 +14,17 @@
 
       # programming languages
       bun
-      python
+      (python3.withPackages (ps:
+        with ps; [
+          ipython
+          matplotlib
+          numpy
+          pandas
+          polars
+          scipy
+          seaborn
+          sympy
+        ]))
       nodejs
       corepack
 

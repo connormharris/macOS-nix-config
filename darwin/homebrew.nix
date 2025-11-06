@@ -16,7 +16,7 @@
     # nixpkgs is best for CLI tools
     casks = [
       # OS enhancements
-      "aerospace"
+      # "aerospace"
       "cleanshot"
       "hiddenbar"
       "raycast"
@@ -30,8 +30,8 @@
 
       # messaging
       "discord"
-      # "slack"
-      # "signal"
+      "slack"
+      "signal"
 
       # other
       # "1password"
