@@ -14,8 +14,8 @@
 
       # programming languages
       bun
-      (python3.withPackages (ps:
-        with ps; [
+      (python3.withPackages (
+        ps: with ps; [
           ipython
           matplotlib
           numpy
@@ -24,9 +24,11 @@
           scipy
           seaborn
           sympy
-        ]))
+        ]
+      ))
       nodejs
       corepack
+      ghc
 
       # misc
       nixd
